@@ -1,0 +1,3 @@
+strategy,n,mean_amp_uV,sd_uV,sem_uV,ci95_lower,ci95_upper,t_stat,df,p_value,cohens_d
+CPz (Single Site),33,-8.417,3.092,0.538,-9.513,-7.321,-15.639,32,1.53e-16,-2.722
+"Cluster (Cz, CPz, Pz)",33,-7.965,2.99,0.52,-9.025,-6.905,-15.303,32,2.828e-16,-2.664

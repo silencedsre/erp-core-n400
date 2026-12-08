@@ -1,0 +1,86 @@
+\documentclass[11pt, a4paper]{article}
+
+% ── Fonts ─────────────────────────────────────────────────────────────
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[expansion=false]{microtype}
+
+% ── Layout ────────────────────────────────────────────────────────────
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\setstretch{1.15}
+
+% ── Math ──────────────────────────────────────────────────────────────
+\usepackage{amsmath, amssymb}
+
+% ── Tables, figures ──────────────────────────────────────────────────
+\usepackage{booktabs}
+\usepackage{graphicx}
+
+% ── Cross-referencing ────────────────────────────────────────────────
+\usepackage[hidelinks,
+            pdftitle={ERP CORE N400 Analysis: Abstract},
+            pdfauthor={Shree Krishna Jamakatel}]{hyperref}
+
+% ── Spacing ──────────────────────────────────────────────────────────
+\usepackage{parskip}
+
+% ══════════════════════════════════════════════════════════════════════
+\begin{document}
+
+\pagestyle{empty}
+
+% ── Title Block ───────────────────────────────────────────────────────
+\begin{center}
+  {\LARGE\bfseries A Python/MNE Implementation of ERP CORE N400 Analysis\\
+  with Automated Ocular Component Classification}\\[0.5em]
+  {\large Shree Krishna Jamakatel}\\[1.2cm]
+  {\normalsize October 2026}
+\end{center}
+
+% ── Abstract ─────────────────────────────────────────────────────────
+\begin{center}
+  \textbf{Abstract}
+\end{center}
+
+\begin{sloppypar}
+\noindent
+ERP CORE provides standardized datasets and reference workflows for evaluating
+event-related potential (ERP) analysis methods. We implemented an open-source
+Python/MNE workflow for the ERP CORE N400 word-pair judgment task, replacing
+manual ocular-component selection with automated classification and examining
+the effect of electrode aggregation on N400 measurements.
+\end{sloppypar}
+
+\begin{sloppypar}
+BIDS-formatted EEG recordings from 40 participants were processed using
+downsampling to 256\,Hz, average-mastoid referencing, filtering, Extended
+Infomax independent component analysis, and component classification with
+\texttt{mne-icalabel}. Target-locked epochs extended from $-200$ to 800\,ms,
+with prestimulus baseline correction. Correct responses within 200--1500\,ms
+were retained, followed by five-stage artifact rejection using
+participant-specific thresholds. Participants with at least 25\% rejected
+trials were excluded. The unrelated-minus-related difference wave was
+quantified over 300--500\,ms at CPz and across a three-electrode cluster
+comprising Cz, CPz, and Pz.
+\end{sloppypar}
+
+Thirty-three participants were retained. At CPz, the mean N400 amplitude was
+$-8.42\,\mu\text{V}$ ($SD = 3.09$), the participant peak amplitude was
+$-11.78\,\mu\text{V}$ ($SD = 3.90$), and the participant peak latency was
+385.3\,ms ($SD = 45.2$). Cluster averaging across Cz, CPz, and Pz yielded a
+less negative mean amplitude of $-7.97\,\mu\text{V}$ ($SD = 2.99$).
+
+The workflow recovered the expected N400 condition difference and documented
+descriptive differences between electrode strategies. It provides a Python
+implementation for further evaluation of automated ERP processing. Formal
+equivalence to the MATLAB reference workflow and independent validation of
+automated component selection remain to be established.
+
+\bigskip
+\noindent\textbf{Keywords:} \textit{N400; event-related potential; ERP CORE;
+MNE-Python; independent component analysis; mne-icalabel; ocular artifact
+classification; semantic processing; EEG; BIDS}
+
+\end{document}

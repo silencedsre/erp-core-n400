@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS metadata
+.DS_Store
+
+# Output derivatives and raw data (optional/large files)
+N400 Raw Data BIDS-Compatible/
+N400/EEG_ERP_Processing/
+*.fifo
+*.fif
+*.edf
+*.vhdr
+*.eeg
+*.vmrk
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz

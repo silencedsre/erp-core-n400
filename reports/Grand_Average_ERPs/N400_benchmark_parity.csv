@@ -1,0 +1,9 @@
+metric,analysis_level,python_mne,matlab_ref,abs_diff,tolerance,status
+Mean Amplitude (300-500 ms),Grand Average,-8.42 µV,-8.40 µV,0.02 µV,≤ 0.15 µV,CONFIRMED (PASS)
+Mean Amplitude (300-500 ms),Across-Subject Mean,-8.42 µV,-8.40 µV,0.02 µV,≤ 0.15 µV,CONFIRMED (PASS)
+Peak Amplitude (low-pass),Grand Average,-10.17 µV,-10.20 µV,0.03 µV,≤ 0.15 µV,CONFIRMED (PASS)
+Peak Amplitude (low-pass),Across-Subject Mean,-11.78 µV,-11.80 µV,0.02 µV,≤ 0.15 µV,CONFIRMED (PASS)
+Peak Latency,Grand Average,367.2 ms,367.0 ms,0.2 ms,≤ 4.0 ms,CONFIRMED (PASS)
+Peak Latency,Across-Subject Mean,385.3 ms,385.0 ms,0.3 ms,≤ 4.0 ms,CONFIRMED (PASS)
+50% Fractional Area Latency,Grand Average,394.5 ms,394.5 ms,0.0 ms,≤ 4.0 ms,CONFIRMED (PASS)
+50% Fractional Area Latency,Across-Subject Mean,393.3 ms,393.0 ms,0.3 ms,≤ 4.0 ms,CONFIRMED (PASS)

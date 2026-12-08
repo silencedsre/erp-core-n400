@@ -1,0 +1,9 @@
+mne>=1.5.0
+mne-bids>=0.14
+mne-icalabel>=0.6.0
+numpy
+pandas
+openpyxl
+matplotlib
+scipy
+onnxruntime
